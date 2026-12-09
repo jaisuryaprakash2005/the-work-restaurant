@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 
-export const img = (name) => `/assets/img/${name}.webp`;
+// BASE_URL is "/" in dev and "./" in the build, so the site works under any path (e.g. GitHub Pages)
+export const img = (name) => `${import.meta.env.BASE_URL}assets/img/${name}.webp`;
 export const money = (n) => "₹" + Number(n).toLocaleString("en-IN");
 export const pad = (n) => String(n).padStart(2, "0");
 export const clamp = (v, a, b) => Math.min(b, Math.max(a, v));

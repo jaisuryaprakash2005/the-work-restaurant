@@ -47,7 +47,7 @@ export default function App() {
   };
 
   // the walk-through 3D booking is its own page, so Three.js never loads on the main site
-  const open3d = () => { window.location.href = "/booking-3d.html"; };
+  const open3d = () => { window.location.href = "./booking-3d.html"; };
 
   return (
     <>

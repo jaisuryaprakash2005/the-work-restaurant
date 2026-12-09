@@ -3,7 +3,7 @@
 import * as THREE from "three";
 import { HDRLoader } from "three/addons/loaders/HDRLoader.js";
 
-const BASE = "/booking3d/sky/";
+const BASE = `${import.meta.env.BASE_URL}booking3d/sky/`;
 const deg = (d) => (d * Math.PI) / 180;
 /* Where the sun (or moon) is painted in each sky photo: u across the equirect, and
    where we want it in the world (azimuth in the x-z plane, measured from +x). */

@@ -1,7 +1,7 @@
 /* Textures: photographed CC0 maps (Poly Haven) + small canvas-drawn patterns. */
 import * as THREE from "three";
 
-const BASE = "/booking3d/";
+const BASE = `${import.meta.env.BASE_URL}booking3d/`;
 let maxAniso = 8;
 export const setAniso = (a) => (maxAniso = Math.min(8, a));
 
@@ -264,7 +264,7 @@ export function ringTexture() {
 /** Image from the main site, as a texture (paintings, TV screens). */
 export function sitePhoto(name) {
   const t = new THREE.Texture();
-  const p = new Promise((res) => loader.load(`/assets/img/${name}.webp`, (img) => {
+  const p = new Promise((res) => loader.load(`${import.meta.env.BASE_URL}assets/img/${name}.webp`, (img) => {
     t.image = img.image; t.needsUpdate = true; done++; onProgress(done / pending.length); res();
   }, undefined, () => { done++; res(); }));
   pending.push(p);

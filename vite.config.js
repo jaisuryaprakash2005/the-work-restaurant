@@ -3,6 +3,8 @@ import react from "@vitejs/plugin-react";
 import { resolve } from "node:path";
 
 export default defineConfig({
+  // relative base: the built site works at any address, including user.github.io/repo-name/
+  base: "./",
   plugins: [react()],
   server: { port: 5173 },
   build: {

@@ -297,7 +297,7 @@ export function createUI(app) {
         <div class="btns">
           <button class="btn-gold" data-ics>Add to calendar</button>
           <button class="btn-dark" data-close>Keep exploring</button>
-          <a class="btn-dark" href="/">Back to the website</a>
+          <a class="btn-dark" href="./">Back to the website</a>
         </div>
       </div>`;
     sheet.querySelector("[data-ics]").addEventListener("click", () => {
